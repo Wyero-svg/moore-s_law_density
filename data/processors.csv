@@ -1,0 +1,15 @@
+chip,vendor,die_area_mm2,num_dies,transistors_millions,estimated,release_date,source
+Phenom II X6 1100T BE,AMD,346,1,905,no,2010-12-07,TechPowerUp CPU Database; Wikipedia Transistor count
+FX-8150,AMD,315,1,1200,no,2011-10-12,TechPowerUp CPU Database; Wikipedia Transistor count
+Core i7-3770K,Intel,160,1,1400,no,2012-04-29,TechPowerUp CPU Database; Wikipedia Transistor count
+Core i7-4770K,Intel,177,1,1400,no,2013-09-03,TechPowerUp CPU Database; Wikipedia Transistor count
+Core i7-6700K,Intel,122,1,1750,no,2015-08-05,TechPowerUp CPU Database; Wikipedia Transistor count
+Ryzen 7 1800X,AMD,213,1,4800,no,2017-03-02,TechPowerUp CPU Database; Wikipedia Transistor count
+Core i9-9900K,Intel,180.3,1,3000,yes,2018-10-19,TechPowerUp CPU Database; Wikipedia Transistor count
+Ryzen 9 3950X,AMD,74,2,7600,no,2019-11-25,TechPowerUp CPU Database; Wikipedia Transistor count
+Ryzen 9 5950X,AMD,80.7,2,8300,no,2020-11-05,TechPowerUp CPU Database; Wikipedia Transistor count
+Core i9-12900K,Intel,215,1,14000,yes,2021-11-04,TechPowerUp CPU Database; Wikipedia Transistor count
+Ryzen 9 7950X,AMD,71,2,13140,no,2022-09-27,TechPowerUp CPU Database; Wikipedia Transistor count
+Core i9-14900K,Intel,257,1,18500,yes,2023-10-17,TechPowerUp CPU Database; Wikipedia Transistor count
+Ryzen 9 9950X,AMD,71,2,16600,no,2024-08-15,TechPowerUp CPU Database; Wikipedia Transistor count
+Core Ultra 9 285K,Intel,243,1,17800,yes,2024-10-24,TechPowerUp CPU Database; Wikipedia Transistor count
